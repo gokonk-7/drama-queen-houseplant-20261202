@@ -1,0 +1,9 @@
+kit/
+kit.tar.gz
+competition.json
+requirements.json
+bundle.tar.gz
+transcripts.tar.gz
+SUBMIT.md
+/output/
+node_modules/
